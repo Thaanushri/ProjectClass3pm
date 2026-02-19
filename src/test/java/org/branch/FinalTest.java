@@ -8,4 +8,13 @@ public class FinalTest {
  }
 	public void tc3() {
   }
+	private void tc4() {
+		// TODO Auto-generated method stub
+
+	}public FinalTest() {
+		// TODO Auto-generated constructor stub
+	}private void tc5() {
+		// TODO Auto-generated method stub
+
+	}
 }
