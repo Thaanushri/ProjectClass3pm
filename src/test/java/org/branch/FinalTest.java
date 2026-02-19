@@ -11,7 +11,7 @@ public class FinalTest {
 	private void tc4() {
 		// TODO Auto-generated method stub
 
-	}public FinalTest() {
+	}public void FinalTest() {
 		// TODO Auto-generated constructor stub
 	}private void tc5() {
 		// TODO Auto-generated method stub
